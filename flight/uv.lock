@@ -661,7 +661,7 @@ requires-dist = [
     { name = "pyrealsense2", marker = "extra == 'realsense'", specifier = ">=2.59.2.11152,<3" },
     { name = "pytest", marker = "extra == 'test'", specifier = ">=9.2.0,<10" },
     { name = "scipy", specifier = ">=1.14,<2" },
-    { name = "ultralytics", marker = "python_full_version >= '3.11' and extra == 'yolo'", specifier = "==8.4.248" },
+    { name = "ultralytics", marker = "python_full_version >= '3.11' and extra == 'yolo'", specifier = "==8.4.258" },
 ]
 provides-extras = ["vision", "realsense", "detector", "yolo", "plot", "test"]
 
@@ -2803,7 +2803,7 @@ wheels = [
 
 [[package]]
 name = "ultralytics"
-version = "8.4.248"
+version = "8.4.258"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
@@ -2818,35 +2818,33 @@ dependencies = [
     { name = "ultralytics-platform" },
     { name = "ultralytics-thop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/71/d1/20a9c74ee06ce8381c6861c59fe2fdf2f82a4d097d145bf516462f57c5ef/ultralytics-8.4.248.tar.gz", hash = "sha256:8c26aff690f6a9cd2f112a68ae8fdd30c4507535ca9191bfebfcc10b2242ff0e", size = 1377989, upload-time = "2026-12-18T20:04:06.732Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/97/c8/8eed03b28dbf0082ad8905f21e2436340eadf8c2d02f624a3d95ecdc8626/ultralytics-8.4.258.tar.gz", hash = "sha256:f17a474ea83b0866d0adcbc882c4290369df75cd730a75a6c4db1d2e492b8294", size = 1378139, upload-time = "2026-12-25T18:42:53.364Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8d/f9/b87e45eb7479be2325ed3acd5c52d7a4df48611bcceaf65b8f8614d4700a/ultralytics-8.4.248-py3-none-any.whl", hash = "sha256:03cf3572afd3a389b29fb585ac8bc5bbb75e1fc6c633161e71e56f86d151a228", size = 1520648, upload-time = "2026-12-18T20:04:02.228Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/5c/2cca464d87c5eff999bfdaad8c4c1bf2a891724f2ae07015b854de6a54e9/ultralytics-8.4.258-py3-none-any.whl", hash = "sha256:08dfdf11cf49cd7b9740fd8d9c146fa58b99901e4605eba2ef2e394b0451fc70", size = 1514864, upload-time = "2026-12-25T18:42:49.177Z" },
 ]
 
 [[package]]
 name = "ultralytics-platform"
-version = "0.2.7"
+version = "0.2.26"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx2" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6f/98/2aacff25c7d46f58b4ad58484478913d728d649d8052546e26595928bd23/ultralytics_platform-0.2.7.tar.gz", hash = "sha256:e6bb47443096a682b266261b0be7c73fcb72bd70080372e717ba1201d8af30be", size = 99424, upload-time = "2026-12-13T14:43:27.815Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d3/f0/5aefe57d8c34f2d7064fa6741dbf1ae680b81cc4cdce075f824a99cb0529/ultralytics_platform-0.2.26.tar.gz", hash = "sha256:b3f865419116826aba3fb5dab8862affe1fd078429581e8d152dc9c59ba479af", size = 100989, upload-time = "2026-12-28T18:28:51.249Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/34/f9/43f1eabd366c542aed55c0c686872a86c8c2e5e906bdff9d94848222eaf1/ultralytics_platform-0.2.7-py3-none-any.whl", hash = "sha256:ba9de018467c1f57ef7b06921b06191cd2351d7b84487469504a8f4137401078", size = 108555, upload-time = "2026-12-13T14:43:26.464Z" },
+    { url = "https://files.pythonhosted.org/packages/be/84/3b2ec8fb1c22ec98313791727872f1e6a94df2ccfa2eb518705bde537406/ultralytics_platform-0.2.26-py3-none-any.whl", hash = "sha256:6f1fd1e918b609e864c85596d13e04c8b7b8fd87d89276bfbe956778922c81fd", size = 111829, upload-time = "2026-12-28T18:28:49.904Z" },
 ]
 
 [[package]]
 name = "ultralytics-thop"
-version = "2.2.6"
+version = "2.2.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "torch" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7d/c7/ec6f03019b3be4db7638fc77f8884c84c515f5304d73a468e823a7a2f6ce/ultralytics_thop-2.2.6.tar.gz", hash = "sha256:fef78836b846c55f682d37c2e413aad481ecf996160b4f716edd9bc72de45bb0", size = 39760, upload-time = "2026-12-17T17:54:38.785Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/96/84/456099dc28f66dc1948568b59b946b18055d4351fb3b0d907ed8d46ae3af/ultralytics_thop-2.2.7.tar.gz", hash = "sha256:b039be024a50a1994731736c739ba5302a84a987b94ebaf98514e08b73c6b60e", size = 39970, upload-time = "2026-12-25T02:11:36.798Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/0d/1818698786bae513949efa1730c834a96051faf686aab8ee72e1cc2a98ef/ultralytics_thop-2.2.6-py3-none-any.whl", hash = "sha256:9e7c803a2b6bdc764b4ff9568afc7c0f88344e79dfa81dcfbb72e9c8ef77f10b", size = 32335, upload-time = "2026-12-17T17:54:37.417Z" },
+    { url = "https://files.pythonhosted.org/packages/41/ed/a9a6cb555299e264ba1ecee14b28925fb2011ae865518a8a31ad5b4adcd0/ultralytics_thop-2.2.7-py3-none-any.whl", hash = "sha256:91c4e4fba72b2fd67a56b121c4cb6881305cbc023d8e545cd076000fbbee439c", size = 32536, upload-time = "2026-12-25T02:11:35.56Z" },
 ]
 
 [[package]]
